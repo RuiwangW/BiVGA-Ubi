@@ -1,1 +1,25 @@
 # BiVGA-Ubi
+
+**BiVGA-Ubi: A Structure-Aware Graph Neural Network for Ubiquitination Site Prediction**
+
+This repository contains the official implementation and datasets for the paper **"BiVGA-Ubi"**.
+
+### 📝 Introduction
+
+**BiVGA-Ubi** is a deep learning framework designed to predict lysine ubiquitination sites with high precision. By integrating protein language models (PLMs) with structure-aware graph neural networks, BiVGA-Ubi effectively captures both sequence semantics and local structural topologies to identify potential modification sites.
+
+### 🚀 Code Release Status
+
+> **Note:** The code and datasets are currently being organized and cleaned for public release.
+
+We are committed to open science. The full source code, pre-trained model weights, and processed datasets will be released progressively following the review process and acceptance of the manuscript.
+
+- [ ] **Model Architecture**: Coming soon
+- [ ] **Training/Inference Scripts**: Coming soon
+- [ ] **Datasets**: Coming soon
+
+Please **Star** ⭐ this repository to stay updated on the release!
+
+### citation
+
+If you find this work useful, please consider citing our paper (DOI will be updated upon publication).
