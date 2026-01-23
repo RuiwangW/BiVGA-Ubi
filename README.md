@@ -1,6 +1,6 @@
 # BiVGA-Ubi
 
-**BiVGA-Ubi: A Structure-Aware Graph Neural Network for Ubiquitination Site Prediction**
+**BiVGA-Ubi: a Bimodal Variational Graph Autoencoder for Ubiquitination Site Prediction**
 
 This repository contains the official implementation and datasets for the paper **"A Structure-Aware Graph Network Reveals the Structural Heterogeneity of Lysine Ubiquitination"**.
 
