@@ -20,6 +20,11 @@ We are committed to open science. The full source code, pre-trained model weight
 
 Please **Star** ⭐ this repository to stay updated on the release!
 
-### citation
+### 💾 Data Availability
+
+The pre-processed datasets and model files used in this work are available on **Figshare**:
+[https://doi.org/10.6084/m9.figshare.30692366](https://doi.org/10.6084/m9.figshare.30692366)
+
+### Citation
 
 If you find this work useful, please consider citing our paper (DOI will be updated upon publication).
