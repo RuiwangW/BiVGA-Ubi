@@ -1,4 +1,4 @@
-## Environment Installation Guide:
+## Environment Installation Guide: 'BiVGA'
 
 This document provides step-by-step instructions for setting up the Python environment required for this project. The environment uses Python 3.10.18 and includes PyTorch (CUDA 12.1), PyTorch Geometric (PyG), Transformers, and various data science and bioinformatics libraries.
 
@@ -59,14 +59,14 @@ pip install numpy==1.26 pandas==2.2.0 tables openi scikit-learn h5py matplotlib 
 For convenience, you can copy and paste this entire block into your terminal to run the setup uninterrupted:
 
 ```bash
-conda create --name topic_rui python=3.10.18 -y
-conda activate topic_rui
+conda create --name BiVGA python=3.10.18 -y
+conda activate BiVGA
 
 pip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu121
 pip install pyg_lib torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-2.3.1+cu121.html
 pip install torch_geometric transformers -i https://pypi.tuna.tsinghua.edu.cn/simple
 pip install numpy==1.26 pandas==2.2.0 tables openi scikit-learn h5py matplotlib biotite seaborn statsmodels tabulate umap-learn imblearn Bio Pyarrow -i https://pypi.tuna.tsinghua.edu.cn/simple
 
-echo "Environment 'topic_rui' installed successfully!"
+echo "Environment 'BiVGA' installed successfully!"
 
 ```
