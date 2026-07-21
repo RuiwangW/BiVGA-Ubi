@@ -48,7 +48,7 @@ pip install torch_geometric transformers -i https://pypi.tuna.tsinghua.edu.cn/si
 Finally, install the remaining dependencies used for data processing, machine learning, and bioinformatics. This is also routed through the Tsinghua mirror to ensure fast and stable downloads.
 
 ```bash
-pip install numpy==1.26 pandas==2.2.0 tables openi scikit-learn h5py matplotlib biotite seaborn statsmodels tabulate umap-learn imblearn Bio Pyarrow -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install numpy==1.26 pandas==2.2.0 tables scikit-learn h5py matplotlib biotite seaborn statsmodels tabulate umap-learn imblearn Bio Pyarrow -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 ```
 
