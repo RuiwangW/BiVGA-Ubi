@@ -12,11 +12,11 @@ These instructions are compatible with both **Linux** and **Windows**.
 ### Step-by-Step Installation
 
 **1. Create and activate the Conda environment**
-First, create a new Conda environment named `topic_rui` with Python 3.10.18, and then activate it.
+First, create a new Conda environment named `BiVGA` with Python 3.10.18, and then activate it.
 
 ```bash
-conda create --name topic_rui python=3.10.18 -y
-conda activate topic_rui
+conda create --name BiVGA python=3.10.18 -y
+conda activate BiVGA
 
 ```
 
