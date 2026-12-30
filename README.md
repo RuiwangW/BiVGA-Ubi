@@ -2,6 +2,12 @@
 
 BiVGA-Ubi predicts lysine modification sites using paired sequence and structure graphs. This repository accompanies **A Structure-Aware Graph Network Reveals the Structural Heterogeneity of Lysine Ubiquitination**. The *E. coli* release uses **pupylation**, not ubiquitination.
 
+## Model overview
+
+[![BiVGA-Ubi model architecture: two encoders process paired sequence and structure subgraphs, then fuse and pool their features for site classification.](docs/assets/bivga-ubi-architecture.png)](docs/assets/bivga-ubi-architecture.png)
+
+*BiVGA-Ubi architecture (manuscript Fig. 2a–b). Sequence and structure encoders feed a shared representation for lysine-site classification. Click the figure to enlarge it.*
+
 ## Install and obtain the release files
 
 See [Environment_build.md](Environment_build.md) for the CPU and CUDA environments. Data and model artifacts are released separately from the code through the [BiVGA-Ubi Figshare record](https://doi.org/10.6084/m9.figshare.30692366). Use this DOI to find the public file list and cite the **version-specific DOI** of the release you actually use.
@@ -74,7 +80,13 @@ With structures in `work/Homo_Ubi/highplddt/pdb/` and array files in `work/Homo_
 python -m bivga_ubi.graphs --sites work/Homo_Ubi/proteins.csv --features-dir work/Homo_Ubi/highplddt/features --structures-dir work/Homo_Ubi/highplddt/pdb --graph-dir work/Homo_Ubi/highplddt/graphs --features esmc esmif
 ```
 
-For new queries use `work/query/all_k.csv` (or the specific-site file) in the same extraction and graph-building commands. Sequence whole-protein graphs use self-edges, bidirectional sequence neighbors, and cosine-similarity edges from up to 30 neighbors. Structure graphs use Cα nearest neighbors (up to 30) and distances and displacements for the four backbone atoms. Each selected K defines an induced subgraph with matching nodes in both modalities. `seqbase` uses a clipped sequence window without padding; `strbase` selects nearest Cα positions and returns them in original sequence order. The model runner uses the correct basis and window from its model ID. To save local graph pairs as files instead of slicing during training/inference:
+For new queries use `work/query/all_k.csv` (or the specific-site file) in the same extraction and graph-building commands. Sequence whole-protein graphs use self-edges, bidirectional sequence neighbors, and cosine-similarity edges from up to 30 neighbors. Structure graphs use Cα nearest neighbors (up to 30) and distances and displacements for the four backbone atoms. Each selected K defines an induced subgraph with matching nodes in both modalities. `seqbase` uses a clipped sequence window without padding; `strbase` selects nearest Cα positions and returns them in original sequence order. The model runner uses the correct basis and window from its model ID.
+
+[![Two lysine-centered window strategies: select neighboring residues by sequence position or by their spatial distance from the lysine.](docs/assets/lysine-window-selection.png)](docs/assets/lysine-window-selection.png)
+
+*Lysine-centered window selection (from manuscript Fig. 1b). The sequence-based window follows residue order; the structure-based window follows Cα proximity. The selected residues are shared by the two graph modalities.*
+
+To save local graph pairs as files instead of slicing during training/inference:
 
 ```bash
 python -m bivga_ubi.graphs --sites work/sites/Homo_Ubi/test_set.csv --graph-dir work/Homo_Ubi/highplddt/graphs --local-dir work/Homo_Ubi/highplddt/local --seq-feature esmc --str-feature esmif --basis seqbase --window 35
