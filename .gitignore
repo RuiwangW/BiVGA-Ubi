@@ -205,3 +205,31 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# BiVGA-Ubi: published release artifacts, local features and experiment outputs
+/Datasets/
+/Models_file/
+/work/
+/runs/
+/artifacts/
+/downloads/
+/inputs/
+/weights/
+/external/
+*.npz
+*.npy
+*.pdb
+*.cif
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.zip
+
+# Old research paths are not part of the maintained feature workflow.
+/Embedding_work/feature_work/
+/Embedding_work/struc_work/

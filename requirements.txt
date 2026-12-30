@@ -1,0 +1,12 @@
+# Install the matching PyTorch 2.3.1 and PyG extension wheels first (see Environment_build.md).
+torch-geometric==2.6.1
+numpy==1.25.0
+pandas==2.3.0
+scipy==1.11.4
+scikit-learn==1.6.1
+tqdm==4.67.1
+matplotlib==3.10.3
+seaborn==0.13.2
+biopython==1.85
+biotite==1.2.0
+tables==3.10.1
